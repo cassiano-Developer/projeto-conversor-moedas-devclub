@@ -1,6 +1,7 @@
 const convertButton = document.querySelector('.convert-button');
 const currencySelect = document.querySelector('.currency-select');
 
+
 function convertValues() {
     const inputCurrencyValue = document.querySelector('.input-currency').value
     const currencyValueToConvert = document.querySelector('.currency-value-to-convert')
@@ -11,7 +12,6 @@ function convertValues() {
     const libraToday = 7.2
     const bitcoinToday = 266441
     const ethereumToday = 8335
-    const realToday = 1.0
 
     if (currencySelect.value == 'dolar') {
         currencyValueToConverted.innerHTML = new Intl.NumberFormat('en-US', {
@@ -26,13 +26,6 @@ function convertValues() {
             style: 'currency',
             currency: 'GBP'
         }).format(inputCurrencyValue/libraToday)
-    }
-
-    if (currencySelect.value == 'real') {
-        currencyValueToConverted.innerHTML = new Intl.NumberFormat('pt-br', {
-            style: 'currency',
-            currency: 'BRL'
-        }).format(inputCurrencyValue/realToday)
     }
 
     if (currencySelect.value == 'bitcoin') {
@@ -75,11 +68,6 @@ function chanCurrency() {
    if (currencySelect.value == 'libra') {
     currencyName.innerHTML = 'Libra Esterlina'
     currencyImage.src = './assets/libra.png'
-   }
-
-   if (currencySelect.value == 'real') {
-    currencyName.innerHTML = 'Real'
-    currencyImage.src = './assets/real.png'
    }
 
    if (currencySelect.value == 'euro') {
