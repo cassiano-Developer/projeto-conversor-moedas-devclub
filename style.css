@@ -104,4 +104,67 @@ section {
     font-size: 20px;
 }
 
+@media (min-width: 421px) and (max-width: 576px) {
+    body {
+        padding: 0 20px;
+    }
+
+    .logo {
+        width: 290px;
+        margin: 24px auto;
+    }
+
+    main {
+        max-width: 430px;
+        padding: 40px 26px 28px;
+    }
+
+    select, input, button {
+        height: 52px;
+    }
+
+    .currency-value, .currency-value-to-convert {
+        font-size: 22px;
+    }
+}
+@media (max-width: 420px) {
+    .logo {
+        width: 240px;
+        margin: 16px auto;
+    }
+
+    main {
+        padding: 32px 18px 20px;
+        margin-bottom: 28px;
+    }
+
+    select, input {
+        margin-bottom: 18px;
+        padding: 0 14px;
+    }
+
+    section {
+        margin-top: 28px;
+    }
+}
+@media (max-width: 340px) {
+    .logo {
+        width: 190px;
+    }
+
+    main {
+        padding: 24px 14px 16px;
+        border-radius: 16px;
+    }
+
+    select, input, button {
+        height: 44px;
+        font-size: 15px;
+    }
+
+    .currency-value, .currency-value-to-convert {
+        font-size: 18px;
+    }
+}
+
 
